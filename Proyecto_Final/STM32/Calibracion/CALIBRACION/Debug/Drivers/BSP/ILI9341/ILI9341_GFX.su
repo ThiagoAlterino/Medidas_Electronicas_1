@@ -1,0 +1,12 @@
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:57:6:ili9341_spi_tft_set_address_rect	40	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:78:6:ili9341_transmit_wait	16	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:87:6:ili9341_transmit_color	24	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:99:6:ili9341_draw_pixel	40	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:118:6:ili9341_draw_line	64	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:188:6:ili9341_draw_rect	40	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:197:6:ili9341_fill_rect	64	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:236:6:ili9341_fill_screen	24	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:242:6:ili9341_draw_bitmap_1b	56	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:289:6:ili9341_draw_char	88	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:344:6:ili9341_draw_string	40	static
+../Drivers/BSP/ILI9341/ILI9341_GFX.c:379:23:ili9341_clip_rect	24	static

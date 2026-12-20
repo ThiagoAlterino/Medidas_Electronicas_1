@@ -1,0 +1,13 @@
+../Drivers/BSP/ILI9341/ILI9341.c:53:12:ili9341_new	11
+../Drivers/BSP/ILI9341/ILI9341.c:96:6:ili9341_spi_tft_select	1
+../Drivers/BSP/ILI9341/ILI9341.c:102:6:ili9341_spi_tft_release	1
+../Drivers/BSP/ILI9341/ILI9341.c:108:6:ili9341_spi_slave_select	1
+../Drivers/BSP/ILI9341/ILI9341.c:114:6:ili9341_spi_slave_release	1
+../Drivers/BSP/ILI9341/ILI9341.c:120:6:ili9341_spi_write_command	5
+../Drivers/BSP/ILI9341/ILI9341.c:131:6:ili9341_spi_write_data	5
+../Drivers/BSP/ILI9341/ILI9341.c:142:6:ili9341_spi_write_data_read	5
+../Drivers/BSP/ILI9341/ILI9341.c:154:6:ili9341_spi_write_command_data	5
+../Drivers/BSP/ILI9341/ILI9341.c:167:13:ili9341_reset	1
+../Drivers/BSP/ILI9341/ILI9341.c:179:13:ili9341_initialize	1
+../Drivers/BSP/ILI9341/ILI9341.c:279:32:ili9341_screen_size	5
+../Drivers/BSP/ILI9341/ILI9341.c:295:16:ili9341_screen_rotation	5

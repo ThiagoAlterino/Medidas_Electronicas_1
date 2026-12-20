@@ -1,0 +1,12 @@
+../Core/APP/app.c:111:6:app_init	1
+../Core/APP/app.c:120:6:vTaskInit	1
+../Core/APP/app.c:144:6:HAL_ADC_ConvHalfCpltCallback	3
+../Core/APP/app.c:155:6:HAL_ADC_ConvCpltCallback	3
+../Core/APP/app.c:166:6:HAL_GPIO_EXTI_Callback	3
+../Core/APP/app.c:177:6:vTaskCalibEMG	9
+../Core/APP/app.c:257:6:Calculo_FFT	3
+../Core/APP/app.c:281:11:Calcular_Frecuencia_Mediana	6
+../Core/APP/app.c:314:6:vTaskDisplay	3
+../Core/APP/app.c:348:6:Ploteo_Senal_Temp	3
+../Core/APP/app.c:378:6:Ploteo_FFT	4
+../Core/APP/app.c:404:6:UI_Dibujar_Marco	1

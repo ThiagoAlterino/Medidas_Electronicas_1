@@ -1,0 +1,13 @@
+../Core/APP/app.c:155:6:app_init	1
+../Core/APP/app.c:165:6:vTaskInit	1
+../Core/APP/app.c:197:6:vTaskMAX30102	24
+../Core/APP/app.c:367:6:HAL_ADC_ConvHalfCpltCallback	3
+../Core/APP/app.c:378:6:HAL_ADC_ConvCpltCallback	3
+../Core/APP/app.c:389:6:vTaskEMG	9
+../Core/APP/app.c:461:6:Calculo_FFT	3
+../Core/APP/app.c:485:6:Calculo_Fatiga	11
+../Core/APP/app.c:564:6:vTaskDisplay	3
+../Core/APP/app.c:586:6:Ploteo_Senal_Temp	6
+../Core/APP/app.c:633:6:Ploteo_FFT	4
+../Core/APP/app.c:659:6:Actualizar_MAX30102	1
+../Core/APP/app.c:673:6:UI_Dibujar_Marco	1

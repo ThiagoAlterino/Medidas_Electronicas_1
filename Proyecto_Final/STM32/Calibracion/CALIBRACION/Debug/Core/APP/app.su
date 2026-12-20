@@ -1,0 +1,12 @@
+../Core/APP/app.c:111:6:app_init	16	static
+../Core/APP/app.c:120:6:vTaskInit	32	static
+../Core/APP/app.c:144:6:HAL_ADC_ConvHalfCpltCallback	24	static,ignoring_inline_asm
+../Core/APP/app.c:155:6:HAL_ADC_ConvCpltCallback	24	static,ignoring_inline_asm
+../Core/APP/app.c:166:6:HAL_GPIO_EXTI_Callback	24	static,ignoring_inline_asm
+../Core/APP/app.c:177:6:vTaskCalibEMG	1608	static
+../Core/APP/app.c:257:6:Calculo_FFT	1064	static
+../Core/APP/app.c:281:11:Calcular_Frecuencia_Mediana	304	static
+../Core/APP/app.c:314:6:vTaskDisplay	592	static
+../Core/APP/app.c:348:6:Ploteo_Senal_Temp	56	static
+../Core/APP/app.c:378:6:Ploteo_FFT	56	static
+../Core/APP/app.c:404:6:UI_Dibujar_Marco	56	static
